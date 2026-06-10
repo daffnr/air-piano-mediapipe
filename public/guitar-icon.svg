@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#0f172a"/>
+  <!-- Guitar body -->
+  <ellipse cx="16" cy="22" rx="8" ry="7" fill="#22c55e" opacity="0.9"/>
+  <!-- Guitar neck -->
+  <rect x="14.5" y="4" width="3" height="14" rx="1.5" fill="#16a34a"/>
+  <!-- Sound hole -->
+  <circle cx="16" cy="22" r="2.5" fill="#0f172a"/>
+  <!-- Frets -->
+  <line x1="14.5" y1="8" x2="17.5" y2="8" stroke="#22c55e" stroke-width="0.8" opacity="0.6"/>
+  <line x1="14.5" y1="11" x2="17.5" y2="11" stroke="#22c55e" stroke-width="0.8" opacity="0.6"/>
+  <line x1="14.5" y1="14" x2="17.5" y2="14" stroke="#22c55e" stroke-width="0.8" opacity="0.6"/>
+  <!-- Tuning pegs -->
+  <circle cx="13" cy="5" r="1.2" fill="#22c55e"/>
+  <circle cx="19" cy="5" r="1.2" fill="#22c55e"/>
+</svg>
